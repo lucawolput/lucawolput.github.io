@@ -89,7 +89,7 @@
 
   "cert_title": { "es": "CERTIFICACIONES", "en": "CERTIFICATIONS" },
   "certifications": [
-    { "name": "Inside LVMH Certificate", "issuer": "LVMH", "status": "2026" },
+    { "name": "Inside LVMH Certificate", "issuer": "LVMH", "status": "" },
     { "name": { "es": "Marketing digital", "en": "Digital marketing" }, "issuer": "HubSpot Academy", "status": "" },
     { "name": { "es": "Crea contenido irresistible", "en": "Create irresistible content" }, "issuer": "Canva", "status": "" },
     { "name": "Excel", "issuer": "Santander Open Academy", "status": "" }
