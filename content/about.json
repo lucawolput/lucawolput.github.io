@@ -99,7 +99,7 @@
   "skills": [
     { "label": { "es": "Marketing", "en": "Marketing" }, "items": { "es": "Branding, marketing digital, creación de contenido, storytelling, redes sociales, comunicación, gestión de proyectos", "en": "Branding, digital marketing, content creation, storytelling, social media, communication, project management" } },
     { "label": { "es": "Herramientas", "en": "Tools" }, "items": { "es": "Microsoft Office (Word, Excel, PowerPoint), Adobe Photoshop, Procreate, Canva, CapCut", "en": "Microsoft Office (Word, Excel, PowerPoint), Adobe Photoshop, Procreate, Canva, CapCut" } },
-    { "label": { "es": "En aprendizaje", "en": "Currently learning" }, "items": { "es": "Figma, Power BI", "en": "Figma, Power BI" } },
+    { "label": { "es": "En aprendizaje", "en": "Currently learning" }, "items": { "es": "Figma, Power BI, Meta Ads", "en": "Figma, Power BI, Meta Ads" } },
     { "label": { "es": "Idiomas", "en": "Languages" }, "items": { "es": "Español y catalán (nativos), inglés (avanzado), francés (intermedio)", "en": "Spanish and Catalan (native), English (fluent), French (intermediate)" } }
   ]
 }
