@@ -61,7 +61,7 @@
       "company": "Emma Pardos Store",
       "role": { "es": "Asistente de marketing y branding (prácticas)", "en": "Marketing and branding assistant (internship)" },
       "points": [
-        { "es": "Colaboré en el desarrollo de la identidad de marca y propuse ideas de campaña alineadas con su posicionamiento.", "en": "Contributed to the brand identity and pitched campaign ideas aligned with its positioning." },
+        { "es": "Colaboré en la identidad de marca de esta tienda slow fashion y propuse ideas de campaña afines a su posicionamiento.", "en": "Contributed to the brand identity of this slow fashion store and pitched campaign ideas aligned with its positioning." },
         { "es": "Creé contenido para redes sociales y apoyé acciones de branding.", "en": "Created social media content and supported branding actions." }
       ],
       "data": { "es": "más de 1.000 visualizaciones", "en": "over 1,000 views" }
@@ -89,15 +89,17 @@
 
   "cert_title": { "es": "CERTIFICACIONES", "en": "CERTIFICATIONS" },
   "certifications": [
-    { "name": "LVMH Inside Program", "issuer": "LVMH", "status": { "es": "En curso", "en": "In progress" } },
+    { "name": "Inside LVMH Certificate", "issuer": "LVMH", "status": "2026" },
     { "name": { "es": "Marketing digital", "en": "Digital marketing" }, "issuer": "HubSpot Academy", "status": "" },
-    { "name": { "es": "Crea contenido irresistible", "en": "Create irresistible content" }, "issuer": "Canva", "status": "" }
+    { "name": { "es": "Crea contenido irresistible", "en": "Create irresistible content" }, "issuer": "Canva", "status": "" },
+    { "name": "Excel", "issuer": "Santander Open Academy", "status": "" }
   ],
 
   "skills_title": { "es": "COMPETENCIAS", "en": "SKILLS" },
   "skills": [
     { "label": { "es": "Marketing", "en": "Marketing" }, "items": { "es": "Branding, marketing digital, creación de contenido, storytelling, redes sociales, comunicación, gestión de proyectos", "en": "Branding, digital marketing, content creation, storytelling, social media, communication, project management" } },
-    { "label": { "es": "Herramientas", "en": "Tools" }, "items": { "es": "Adobe Photoshop, Procreate, Canva, CapCut, Microsoft Excel", "en": "Adobe Photoshop, Procreate, Canva, CapCut, Microsoft Excel" } },
+    { "label": { "es": "Herramientas", "en": "Tools" }, "items": { "es": "Microsoft Office (Word, Excel, PowerPoint), Adobe Photoshop, Procreate, Canva, CapCut", "en": "Microsoft Office (Word, Excel, PowerPoint), Adobe Photoshop, Procreate, Canva, CapCut" } },
+    { "label": { "es": "En aprendizaje", "en": "Currently learning" }, "items": { "es": "Figma, Power BI", "en": "Figma, Power BI" } },
     { "label": { "es": "Idiomas", "en": "Languages" }, "items": { "es": "Español y catalán (nativos), inglés (avanzado), francés (intermedio)", "en": "Spanish and Catalan (native), English (fluent), French (intermediate)" } }
   ]
 }
