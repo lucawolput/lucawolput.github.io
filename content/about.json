@@ -43,8 +43,10 @@
       "company": "Lens & Words",
       "role": { "es": "Fundadora y creadora de contenido", "en": "Founder and content creator" },
       "points": [
-        { "es": "Cuenta editorial de Instagram que analiza campañas de marketing y estrategias de marca.", "en": "Editorial Instagram account analysing marketing campaigns and brand strategies." }
-      ]
+        { "es": "Cuenta editorial de Instagram que analiza campañas de marketing y estrategias de marca.", "en": "Editorial Instagram account analysing marketing campaigns and brand strategies." },
+        { "es": "Contenido diario en carruseles, reels y stories, con análisis de resultados en Metricool.", "en": "Daily content across carousels, reels and stories, with results analysed in Metricool." }
+      ],
+      "data": { "es": "+60% de engagement en menos de un mes", "en": "+60% engagement in under a month" }
     },
     {
       "years": { "es": "2023", "en": "2023" },

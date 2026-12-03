@@ -543,8 +543,8 @@
         "en": "Pace"
       },
       "data": {
-        "es": "3 publicaciones por semana",
-        "en": "3 posts a week"
+        "es": "Contenido cada día: carruseles, reels y stories",
+        "en": "Daily content: carousels, reels and stories"
       },
       "role": {
         "es": "Fundadora y creadora de contenido",
@@ -559,12 +559,12 @@
         "en": "Stop reading about social media and actually start doing it: understand content calendars, trends and editing from the inside."
       },
       "idea": {
-        "es": "Una cuenta que analiza las campañas y movimientos de marketing que más me interesan, de todos los ámbitos, con estética de revista elegante y un toque divertido. Publiqué el primer post en verano para obligarme a empezar; después vinieron las primeras pruebas de feed hasta encontrar mi estilo y el formato que mejor funciona.",
-        "en": "An account analysing the marketing campaigns and moves I find most interesting, across every field, with an elegant magazine look and a playful touch. I published the first post in summer to push myself to start; then came the first feed tests until I found my style and the format that works best."
+        "es": "Una cuenta que analiza las campañas y movimientos de marketing que más me interesan, de todos los ámbitos, con estética de revista elegante y un toque divertido. Publiqué el primer post en verano para obligarme a empezar; después vinieron las primeras pruebas de feed hasta encontrar mi estilo y mis secciones: The Cover, The Archive, Editor's Verdict y LW. Take.",
+        "en": "An account analysing the marketing campaigns and moves I find most interesting, across every field, with an elegant magazine look and a playful touch. I published the first post in summer to push myself to start; then came the first feed tests until I found my style and my sections: The Cover, The Archive, Editor's Verdict and LW. Take."
       },
       "next_steps": {
-        "es": "La publicación \"Three Christmas films, one verdict\" es la que marca la estética de las siguientes: es la que más interacción ha tenido y en la que he encontrado el estilo que más me gusta. Ahora publico con constancia tres veces por semana.",
-        "en": "The post \"Three Christmas films, one verdict\" is the one that sets the look for the rest: it's had the most engagement and it's where I found the style I like most. I now post consistently three times a week."
+        "es": "Ahora cubro la actualidad del marketing cada día, combinando carruseles, reels y stories, y analizo los resultados con Metricool para decidir qué publicar. Los datos me han enseñado dos cosas: los posts con una opinión clara y un dato sorprendente generan más interacción, y los reels multiplican el alcance. Mi reel sobre Rhode superó las 1.000 reproducciones y el del color Pantone 2027 pasó de las 500.",
+        "en": "I now cover marketing news every day, mixing carousels, reels and stories, and I analyse the results with Metricool to decide what to post next. The data has taught me two things: posts with a clear opinion and a surprising fact drive more engagement, and reels multiply reach. My reel on Rhode passed 1,000 views and the one on Pantone's 2027 colour went past 500."
       },
       "link": {
         "url": "https://www.instagram.com/lensandwords.lw/",
@@ -575,46 +575,87 @@
       },
       "figures": [
         {
-          "value": "3",
+          "value": "+60%",
           "label": {
-            "es": "publicaciones por semana",
-            "en": "posts a week"
+            "es": "Engagement rate por post, de los 3 primeros carruseles a los de finales de noviembre",
+            "en": "Engagement rate per post, from the first 3 carousels to late November"
+          }
+        },
+        {
+          "value": "1.029",
+          "label": {
+            "es": "Views en un solo reel (Rhode), con 816 cuentas de alcance",
+            "en": "Views on a single reel (Rhode), with 816 accounts reached"
+          }
+        },
+        {
+          "value": "×13",
+          "label": {
+            "es": "Views medias por reel frente a las de un carrusel",
+            "en": "Average views per reel compared with a carousel"
+          }
+        },
+        {
+          "value": "2.114",
+          "label": {
+            "es": "Views totales de la cuenta en 15 días (18 nov – 2 dic)",
+            "en": "Total account views in 15 days (18 Nov – 2 Dec)"
           }
         }
       ],
       "gallery": [
         {
-          "src": "assets/img/projects/lens-and-words-02.webp",
+          "video": "assets/video/lens-and-words-pantone.mp4",
+          "poster": "assets/img/projects/lens-and-words-pantone-poster.webp",
           "caption": {
-            "es": "Diapositiva 2: Gucci",
-            "en": "Slide 2: Gucci"
+            "es": "Reel: Pantone y su color de 2027",
+            "en": "Reel: Pantone's 2027 colour"
           }
         },
         {
-          "src": "assets/img/projects/lens-and-words-03.webp",
+          "src": "assets/img/projects/lens-and-words-volkswagen.webp",
           "caption": {
-            "es": "Diapositiva 3: Levi's",
-            "en": "Slide 3: Levi's"
+            "es": "The Archive: Volkswagen, \"Think Small\" (portada)",
+            "en": "The Archive: Volkswagen, \"Think Small\" (cover)"
           }
         },
         {
-          "src": "assets/img/projects/lens-and-words-04.webp",
+          "src": "assets/img/projects/lens-and-words-patagonia.webp",
           "caption": {
-            "es": "Diapositiva 4: Tiffany & Co.",
-            "en": "Slide 4: Tiffany & Co."
+            "es": "The Archive: Patagonia, \"Don't Buy This Jacket\" (portada)",
+            "en": "The Archive: Patagonia, \"Don't Buy This Jacket\" (cover)"
           }
         },
         {
-          "src": "assets/img/projects/lens-and-words-05.webp",
+          "video": "assets/video/lens-and-words-rhode.mp4",
+          "poster": "assets/img/projects/lens-and-words-rhode-poster.webp",
           "caption": {
-            "es": "Diapositiva 5: la conclusión",
-            "en": "Slide 5: the takeaway"
+            "es": "Reel: Rhode, 1.029 views",
+            "en": "Reel: Rhode, 1,029 views"
+          }
+        },
+        {
+          "src": "assets/img/projects/lens-and-words-volkswagen-03.webp",
+          "caption": {
+            "es": "Volkswagen: el análisis del anuncio",
+            "en": "Volkswagen: breaking down the ad"
+          }
+        },
+        {
+          "src": "assets/img/projects/lens-and-words-patagonia-05.webp",
+          "caption": {
+            "es": "Patagonia: la diapositiva de cierre",
+            "en": "Patagonia: the closing slide"
           }
         }
       ],
       "gallery_intro": {
-        "es": "Todas las imágenes son de la misma publicación, la que marca la estética de la cuenta.",
-        "en": "All images come from the same post, the one that sets the account's look."
+        "es": "Una selección de reels y carruseles recientes de la cuenta.",
+        "en": "A selection of recent reels and carousels from the account."
+      },
+      "note": {
+        "es": "Datos de Metricool, noviembre y diciembre de 2026.",
+        "en": "Data from Metricool, November and December 2026."
       }
     },
     {
