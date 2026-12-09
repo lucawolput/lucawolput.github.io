@@ -607,6 +607,38 @@
             "en": "Organic content for stories"
           }
         }
+      ],
+      "decisions": [
+        {
+          "seen": {
+            "es": "La foto de producto sola no transmitía que las piezas están hechas a mano.",
+            "en": "Product photos alone didn't show that the pieces are handmade."
+          },
+          "decided": {
+            "es": "Animaciones frame a frame dibujadas a mano, mezcladas con materiales 3D, para reforzar el sentido artesanal y casero de la marca.",
+            "en": "Hand-drawn, frame-by-frame animations mixed with 3D materials, to reinforce the brand's handmade, homemade feel."
+          }
+        },
+        {
+          "seen": {
+            "es": "Un pañuelo puede parecer un producto con un solo uso.",
+            "en": "A scarf can seem like a single-use product."
+          },
+          "decided": {
+            "es": "Enseñar varias formas de llevarlo, para darle más valor y más ocasiones de uso.",
+            "en": "Show several ways to wear it, adding value and more occasions to use it."
+          }
+        },
+        {
+          "seen": {
+            "es": "Es una marca slow fashion: un tono de venta agresivo no encajaba.",
+            "en": "It's a slow fashion brand: an aggressive sales tone didn't fit."
+          },
+          "decided": {
+            "es": "Un tono natural y cercano, enseñando el lado humano de la marca.",
+            "en": "A natural, warm tone that shows the brand's human side."
+          }
+        }
       ]
     },
     {
