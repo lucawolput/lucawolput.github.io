@@ -88,6 +88,42 @@
       "watch": {
         "es": "Ver en YouTube",
         "en": "Watch on YouTube"
+      },
+      "decisions": {
+        "es": "Decisiones clave",
+        "en": "Key decisions"
+      },
+      "decisions_intro": {
+        "es": "Lo que vi, y lo que decidí hacer con ello.",
+        "en": "What I saw, and what I decided to do about it."
+      },
+      "seen": {
+        "es": "Lo que vi",
+        "en": "What I saw"
+      },
+      "decided": {
+        "es": "Lo que decidí",
+        "en": "What I decided"
+      },
+      "kpis": {
+        "es": "KPIs objetivo",
+        "en": "Target KPIs"
+      },
+      "kpis_tag": {
+        "es": "no resultado",
+        "en": "not a result"
+      },
+      "decisions_title": {
+        "es": "El porqué",
+        "en": "The why"
+      },
+      "kpis_intro": {
+        "es": "Cómo sabría si funciona.",
+        "en": "How I'd know it works."
+      },
+      "kpis_stamp": {
+        "es": "OBJETIVO",
+        "en": "TARGET"
       }
     }
   },
@@ -204,6 +240,18 @@
             "en": "Storyboard used as the basis for the spot's production"
           }
         }
+      ],
+      "decisions": [
+        {
+          "seen": {
+            "es": "Los anuncios de Navidad suelen enseñar la cabalgata desde fuera, con carrozas y multitudes.",
+            "en": "Christmas ads usually show the Three Kings parade from the outside, with floats and crowds."
+          },
+          "decided": {
+            "es": "Contarla desde la mirada de los niños: la escena de la niña sobre una montaña de caramelos transmite la ilusión desde su altura.",
+            "en": "Tell it through children's eyes: the scene of a girl on a mountain of sweets shows the magic from their height."
+          }
+        }
       ]
     },
     {
@@ -247,24 +295,10 @@
       },
       "figures": [
         {
-          "value": "2.000",
-          "label": {
-            "es": "nuevos Lacoste Members en Barcelona",
-            "en": "new Lacoste Members in Barcelona"
-          }
-        },
-        {
           "value": "14",
           "label": {
             "es": "días de pista pop-up",
             "en": "days of pop-up court"
-          }
-        },
-        {
-          "value": "10 %",
-          "label": {
-            "es": "compra en los 3 meses siguientes",
-            "en": "buy within the next 3 months"
           }
         }
       ],
@@ -301,7 +335,62 @@
       "note": {
         "es": "Proyecto conceptual. No es un encargo de Lacoste.",
         "en": "Conceptual project. Not commissioned by Lacoste."
-      }
+      },
+      "decisions": [
+        {
+          "seen": {
+            "es": "En Barcelona el pádel se juega y el tenis se mira.",
+            "en": "In Barcelona, padel is played and tennis is watched."
+          },
+          "decided": {
+            "es": "No competir con el pádel: hacer el tenis accesible con turnos gratis de 10 minutos con entrenador.",
+            "en": "Not to compete with padel: make tennis accessible with free 10-minute sessions with a coach."
+          }
+        },
+        {
+          "seen": {
+            "es": "El público objetivo no juega al tenis ni va a clubs.",
+            "en": "The target audience doesn't play tennis or go to clubs."
+          },
+          "decided": {
+            "es": "Llevar la pista a Plaça de Catalunya, donde pasa la gente, y no a un club.",
+            "en": "Take the court to Plaça de Catalunya, where people already pass by, not to a club."
+          }
+        },
+        {
+          "seen": {
+            "es": "Una activación de imagen es difícil de medir.",
+            "en": "A brand activation is hard to measure."
+          },
+          "decided": {
+            "es": "Para jugar hay que registrarse en Lacoste Members: el pop-up genera base de datos y el KPI principal es el coste por Member.",
+            "en": "Playing requires signing up to Lacoste Members: the pop-up builds a database and the main KPI is cost per Member."
+          }
+        }
+      ],
+      "kpis": [
+        {
+          "value": "2.000",
+          "label": {
+            "es": "nuevos Lacoste Members en Barcelona",
+            "en": "new Lacoste Members in Barcelona"
+          }
+        },
+        {
+          "value": "10 %",
+          "label": {
+            "es": "compra en los 3 meses siguientes",
+            "en": "buy within the next 3 months"
+          }
+        },
+        {
+          "value": "30 €",
+          "label": {
+            "es": "coste máximo por nuevo Member",
+            "en": "maximum cost per new Member"
+          }
+        }
+      ]
     },
     {
       "id": "lor-navidad",
@@ -384,7 +473,62 @@
       "note": {
         "es": "Proyecto conceptual no oficial. Imágenes creadas con IA y retocadas.",
         "en": "Unofficial conceptual project. Images created with AI and retouched."
-      }
+      },
+      "decisions": [
+        {
+          "seen": {
+            "es": "El oro en la taza falsearía el producto.",
+            "en": "Gold in the cup would misrepresent the product."
+          },
+          "decided": {
+            "es": "El dorado vive en el packaging y no en la taza: magia sin perder la verdad del café.",
+            "en": "The gold lives in the packaging, not the cup: magic without losing the truth of the coffee."
+          }
+        },
+        {
+          "seen": {
+            "es": "En 30 segundos solo cabe una historia.",
+            "en": "Thirty seconds only fit one story."
+          },
+          "decided": {
+            "es": "Una sola noche contada en 7 escenas.",
+            "en": "A single night told in 7 scenes."
+          }
+        },
+        {
+          "seen": {
+            "es": "Gran parte del visionado será en redes.",
+            "en": "Much of the viewing will happen on social media."
+          },
+          "decided": {
+            "es": "Pensar la versión vertical desde el principio, no adaptarla después.",
+            "en": "Design the vertical version from the start, not adapt it afterwards."
+          }
+        }
+      ],
+      "kpis": [
+        {
+          "value": "25 %",
+          "label": {
+            "es": "de visionado completo en Reels",
+            "en": "full views on Reels"
+          }
+        },
+        {
+          "value": "+20 %",
+          "label": {
+            "es": "de búsquedas de \"L'OR\" en Google en diciembre frente a noviembre",
+            "en": "Google searches for \"L'OR\" in December vs November"
+          }
+        },
+        {
+          "value": "+15 %",
+          "label": {
+            "es": "de ventas de packs regalo frente a la Navidad anterior",
+            "en": "gift pack sales vs the previous Christmas"
+          }
+        }
+      ]
     },
     {
       "id": "emma-pardos",
@@ -515,7 +659,42 @@
         "en": "Launch of the new account and first visibility and acquisition metrics. This project will be updated here."
       },
       "figures": [],
-      "gallery": []
+      "gallery": [],
+      "decisions": [
+        {
+          "seen": {
+            "es": "La cuenta antigua no reflejaba la nueva marca.",
+            "en": "The old account didn't reflect the new brand."
+          },
+          "decided": {
+            "es": "Empezar una cuenta de Instagram nueva desde cero, para que la marca salga limpia.",
+            "en": "Start a brand-new Instagram account from scratch, so the brand launches clean."
+          }
+        }
+      ],
+      "kpis": [
+        {
+          "value": "150",
+          "label": {
+            "es": "seguidores en la cuenta nueva en 3 meses",
+            "en": "followers on the new account in 3 months"
+          }
+        },
+        {
+          "value": "10",
+          "label": {
+            "es": "consultas al mes por mensaje directo",
+            "en": "enquiries a month by direct message"
+          }
+        },
+        {
+          "value": "80 %",
+          "label": {
+            "es": "de las clientas actuales siguen la cuenta",
+            "en": "of current clients follow the account"
+          }
+        }
+      ]
     },
     {
       "id": "lens-and-words",
@@ -656,7 +835,55 @@
       "note": {
         "es": "Datos de Metricool, noviembre y diciembre de 2026.",
         "en": "Data from Metricool, November and December 2026."
-      }
+      },
+      "decisions": [
+        {
+          "seen": {
+            "es": "Los reels consiguen ×13 views frente a los carruseles.",
+            "en": "Reels get ×13 views compared with carousels."
+          },
+          "decided": {
+            "es": "Más reels para captar y carruseles para el análisis en profundidad.",
+            "en": "More reels to reach new people, carousels for in-depth analysis."
+          }
+        },
+        {
+          "seen": {
+            "es": "El reel de Rhode retuvo (solo el 34% lo pasó en 3 s); el de Pantone no (86%).",
+            "en": "The Rhode reel held attention (only 34% skipped it within 3 s); the Pantone one didn't (86%)."
+          },
+          "decided": {
+            "es": "Cada reel empieza con una cara conocida o una imagen potente en el primer segundo.",
+            "en": "Every reel opens with a known face or a strong image in the first second."
+          }
+        },
+        {
+          "seen": {
+            "es": "Más de 1.200 personas alcanzadas con reels y solo 3 seguidores nuevos.",
+            "en": "Over 1,200 people reached with reels and only 3 new followers."
+          },
+          "decided": {
+            "es": "El fallo está en la conversión: nueva bio y los 3 mejores posts fijados en el perfil.",
+            "en": "The problem is conversion: a new bio and the 3 best posts pinned to the profile."
+          }
+        }
+      ],
+      "kpis": [
+        {
+          "value": "80–100",
+          "label": {
+            "es": "seguidores a final de diciembre (desde 22)",
+            "en": "followers by the end of December (from 22)"
+          }
+        },
+        {
+          "value": "1 %",
+          "label": {
+            "es": "del alcance de los reels convertido en seguidores",
+            "en": "of reel reach converted into followers"
+          }
+        }
+      ]
     },
     {
       "id": "daisy-market",
@@ -739,7 +966,62 @@
       "note": {
         "es": "Proyecto conceptual. No es un encargo de Marc Jacobs. Imágenes generadas con IA.",
         "en": "Conceptual project. Not commissioned by Marc Jacobs. AI-generated images."
-      }
+      },
+      "decisions": [
+        {
+          "seen": {
+            "es": "Las notas olfativas son abstractas y difíciles de imaginar.",
+            "en": "Fragrance notes are abstract and hard to imagine."
+          },
+          "decided": {
+            "es": "Convertirlas en ingredientes reales que se pueden oler y tocar.",
+            "en": "Turn them into real ingredients you can smell and touch."
+          }
+        },
+        {
+          "seen": {
+            "es": "Elegir una colonia puede intimidar.",
+            "en": "Choosing a fragrance can feel intimidating."
+          },
+          "decided": {
+            "es": "Una cesta y siete puestos convierten la elección en un juego.",
+            "en": "A basket and seven stalls turn the choice into a game."
+          }
+        },
+        {
+          "seen": {
+            "es": "Una compra se siente más propia si la eliges tú.",
+            "en": "A purchase feels more yours when you choose it."
+          },
+          "decided": {
+            "es": "La colonia final sale de los ingredientes de tu cesta.",
+            "en": "The final fragrance comes from the ingredients in your basket."
+          }
+        }
+      ],
+      "kpis": [
+        {
+          "value": "400",
+          "label": {
+            "es": "participantes al día",
+            "en": "participants a day"
+          }
+        },
+        {
+          "value": "25 %",
+          "label": {
+            "es": "compra en el mostrador",
+            "en": "buy at the counter"
+          }
+        },
+        {
+          "value": "10 %",
+          "label": {
+            "es": "comparte su cesta en redes",
+            "en": "share their basket on social media"
+          }
+        }
+      ]
     },
     {
       "id": "soft-landing",
@@ -782,24 +1064,10 @@
       },
       "figures": [
         {
-          "value": "3 M",
-          "label": {
-            "es": "de alcance en redes como objetivo",
-            "en": "social reach target"
-          }
-        },
-        {
           "value": "40",
           "label": {
             "es": "creadoras",
             "en": "creators"
-          }
-        },
-        {
-          "value": "5.000",
-          "label": {
-            "es": "visitas al pop-up",
-            "en": "pop-up visits"
           }
         }
       ],
@@ -836,7 +1104,55 @@
       "note": {
         "es": "Proyecto conceptual. No es un encargo de L'Oréal Paris.",
         "en": "Conceptual project. Not commissioned by L'Oréal Paris."
-      }
+      },
+      "decisions": [
+        {
+          "seen": {
+            "es": "En mi encuesta, 24 de 30 mujeres llevaban maquillaje en el bolso para retocarse.",
+            "en": "In my survey, 24 out of 30 women carried make-up in their bag to touch up."
+          },
+          "decided": {
+            "es": "Diseñar el producto para el retoque, no para el maquillaje completo.",
+            "en": "Design the product for the touch-up, not for a full make-up routine."
+          }
+        },
+        {
+          "seen": {
+            "es": "Es una compra rápida y por impulso.",
+            "en": "It is a quick, impulse purchase."
+          },
+          "decided": {
+            "es": "TikTok Shop y creadoras, además de la tienda.",
+            "en": "TikTok Shop and creators, on top of the store."
+          }
+        },
+        {
+          "seen": {
+            "es": "Las ventas pueden subir por motivos ajenos a la campaña.",
+            "en": "Sales can rise for reasons unrelated to the campaign."
+          },
+          "decided": {
+            "es": "Comparar con puntos de venta sin campaña (grupo de control) para medir el efecto real.",
+            "en": "Compare against stores without the campaign (a control group) to measure the real effect."
+          }
+        }
+      ],
+      "kpis": [
+        {
+          "value": "3 M",
+          "label": {
+            "es": "de alcance en redes",
+            "en": "social media reach"
+          }
+        },
+        {
+          "value": "5.000",
+          "label": {
+            "es": "visitas al pop-up",
+            "en": "pop-up visits"
+          }
+        }
+      ]
     },
     {
       "id": "dfyne-email",
@@ -919,7 +1235,62 @@
       "note": {
         "es": "Proyecto conceptual de práctica. No es una comunicación oficial de DFYNE.",
         "en": "Conceptual practice project. Not an official DFYNE communication."
-      }
+      },
+      "decisions": [
+        {
+          "seen": {
+            "es": "La bolsa acompaña todo el día, del trabajo al gimnasio.",
+            "en": "The bag goes everywhere, from work to the gym."
+          },
+          "decided": {
+            "es": "La bolsa como hilo conductor de todo el email.",
+            "en": "The bag as the common thread of the whole email."
+          }
+        },
+        {
+          "seen": {
+            "es": "Un catálogo entero satura en un email.",
+            "en": "A whole catalogue overwhelms an email."
+          },
+          "decided": {
+            "es": "Solo 3 productos de la colección.",
+            "en": "Only 3 products from the collection."
+          }
+        },
+        {
+          "seen": {
+            "es": "Varias llamadas a la acción dispersan el clic.",
+            "en": "Several calls to action scatter the click."
+          },
+          "decided": {
+            "es": "Dos llamadas a la acción como máximo.",
+            "en": "Two calls to action at most."
+          }
+        }
+      ],
+      "kpis": [
+        {
+          "value": "35 %",
+          "label": {
+            "es": "tasa de apertura (orientativa)",
+            "en": "open rate (indicative)"
+          }
+        },
+        {
+          "value": "3 %",
+          "label": {
+            "es": "tasa de clics",
+            "en": "click-through rate"
+          }
+        },
+        {
+          "value": "2 %",
+          "label": {
+            "es": "compra desde el clic",
+            "en": "purchase from click"
+          }
+        }
+      ]
     },
     {
       "id": "bon-gra",
@@ -987,7 +1358,62 @@
       "note": {
         "es": "Marca conceptual creada por Luca Wolput.",
         "en": "Conceptual brand created by Luca Wolput."
-      }
+      },
+      "decisions": [
+        {
+          "seen": {
+            "es": "La galleta de la abuela es el producto estrella.",
+            "en": "Grandma's cookie is the star product."
+          },
+          "decided": {
+            "es": "Una galleta sonriente como logo y mascota, para dar cercanía.",
+            "en": "A smiling cookie as logo and mascot, to feel warm and close."
+          }
+        },
+        {
+          "seen": {
+            "es": "La cafetería está en Gràcia, un barrio con mucha identidad.",
+            "en": "The café is in Gràcia, a neighbourhood with a strong identity."
+          },
+          "decided": {
+            "es": "Todo el tono de marca en catalán.",
+            "en": "The whole brand voice in Catalan."
+          }
+        },
+        {
+          "seen": {
+            "es": "La marca tiene que transmitir horno y tradición.",
+            "en": "The brand has to feel like an oven and tradition."
+          },
+          "decided": {
+            "es": "Rojo y crema como colores de marca.",
+            "en": "Red and cream as brand colours."
+          }
+        }
+      ],
+      "kpis": [
+        {
+          "value": "500",
+          "label": {
+            "es": "seguidores de la zona en 3 meses",
+            "en": "local followers in 3 months"
+          }
+        },
+        {
+          "value": "1 de 5",
+          "label": {
+            "es": "clientes que llega por Instagram (preguntando en caja)",
+            "en": "customers who come through Instagram (asked at the till)"
+          }
+        },
+        {
+          "value": "+30 %",
+          "label": {
+            "es": "de guardados en los lanzamientos de sabor frente a la media",
+            "en": "more saves on flavour launches than average"
+          }
+        }
+      ]
     }
   ]
 }

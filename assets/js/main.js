@@ -185,6 +185,32 @@
     ].filter(s => s[1]);
     fill('pd-story', story.map(([k, v]) => `<div data-reveal><span class="small">${esc(tr(k))}</span><p>${esc(tr(v))}</p></div>`).join(''));
 
+    const dec = p.decisions || [];
+    fill('pd-decisions', dec.length ? `
+      <div class="pd-decisions__inner">
+        <header class="pd-decisions__head" data-reveal>
+          <span class="small">${esc(tr(f.decisions))}</span>
+          <h2 class="pd-decisions__title">${esc(tr(f.decisions_title))}</h2>
+          <p class="phrase">${esc(tr(f.decisions_intro))}</p>
+        </header>
+        <ol class="pd-decisions__list">${dec.map((d, n) => `
+          <li data-reveal>
+            <span class="pd-decisions__n">${String(n + 1).padStart(2, '0')}</span>
+            <p class="pd-decisions__seen"><span class="small">${esc(tr(f.seen))}</span>${esc(tr(d.seen))}</p>
+            <p class="pd-decisions__decided"><span class="small">${esc(tr(f.decided))}</span>${esc(tr(d.decided))}</p>
+          </li>`).join('')}</ol>
+      </div>` : '');
+    const kp = p.kpis || [];
+    fill('pd-kpis', kp.length ? `
+      <div class="pd-kpis__head" data-reveal>
+        <div><h2 class="pd-kpis__title">${esc(tr(f.kpis))}</h2><p class="phrase">${esc(tr(f.kpis_intro))}</p></div>
+        <span class="pd-kpis__stamp" aria-label="${esc(tr(f.kpis_tag))}"><b>${esc(tr(f.kpis_stamp))}</b><small>${esc(tr(f.kpis_tag))}</small></span>
+      </div>
+      <div class="pd-kpis__grid">${kp.map((x, n) => `<div data-reveal><em>${String(n + 1).padStart(2, '0')}</em><b>${esc(x.value)}</b><span>${esc(tr(x.label))}</span></div>`).join('')}</div>` : '');
+    // conceptuales: primero los objetivos; reales y en curso: primero lo conseguido
+    const kEl = $('pd-kpis'), fEl = $('pd-figures');
+    if (kEl && fEl) { if (p.type === 'conceptual') fEl.before(kEl); else fEl.after(kEl); }
+
     fill('pd-figures', (p.figures || []).map(x => `<div data-reveal><b>${esc(x.value)}</b><span>${esc(tr(x.label))}</span></div>`).join(''));
 
     fill('pd-video', p.video ? `
